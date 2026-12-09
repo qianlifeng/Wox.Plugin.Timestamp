@@ -1,0 +1,76 @@
+{
+    "Id":  "c3e8a1d4-7b2f-4f19-9e6a-2d5c8b1a4f70",
+    "Name":  "i18n:plugin.name",
+    "Author":  "qianlifeng",
+    "Version":  "2.0.0",
+    "MinWoxVersion":  "2.5.2",
+    "Description":  "i18n:plugin.description",
+    "Icon":  "emoji:🕗",
+    "TriggerKeywords":  [
+                            "tt"
+                        ],
+    "Runtime":  "WASM",
+    "Website":  "https://github.com/qianlifeng/Wox.Plugin.Timestamp",
+    "Entry":  "wox_plugin_timestamp.wasm",
+    "SupportedOS":  [
+                        "windows",
+                        "linux",
+                        "darwin"
+                    ],
+    "Lifecycle":  {
+                      "Mode":  "on_demand"
+                  },
+    "Permissions":  {
+                        "Capabilities":  [
+                                             "clipboard_write"
+                                         ]
+                    },
+    "SettingDefinitions":  [
+                               {
+                                   "Value":  {
+                                                 "Key":  "utc_offset",
+                                                 "Label":  "i18n:setting.utc_offset",
+                                                 "Tooltip":  "i18n:setting.utc_offset.tooltip",
+                                                 "DefaultValue":  "",
+                                                 "Style":  {
+                                                               "Width":  200
+                                                           }
+                                             },
+                                   "Type":  "textbox"
+                               }
+                           ],
+    "I18n":  {
+                 "en_US":  {
+                               "plugin.name":  "Timestamp",
+                               "plugin.description":  "Convert between Unix timestamps and datetime strings",
+                               "label.unix":  "Unix timestamp",
+                               "label.unix_ms":  "Unix timestamp (ms)",
+                               "label.local":  "Local time",
+                               "label.utc":  "UTC time",
+                               "label.iso":  "ISO 8601",
+                               "hint.empty":  "Enter a timestamp or datetime to convert",
+                               "hint.invalid":  "Unable to parse this value",
+                               "hint.invalid.subtitle":  "Use a Unix timestamp or a datetime such as 2009-05-01 14:57:32",
+                               "action.copy":  "Copy",
+                               "lang.code":  "en",
+                               "setting.utc_offset":  "Local UTC offset",
+                               "setting.utc_offset.tooltip":  "Wasm plugins cannot read the system time zone. Enter your offset such as +08:00 or -5 (empty = TZ env var, else UTC)"
+                           },
+                 "zh_CN":  {
+                               "plugin.name":  "时间戳",
+                               "plugin.description":  "在 Unix 时间戳和日期时间之间互转",
+                               "label.unix":  "Unix 时间戳",
+                               "label.unix_ms":  "Unix 时间戳（毫秒）",
+                               "label.utc":  "UTC 时间",
+                               "label.local":  "本地时间",
+                               "label.iso":  "ISO 8601",
+                               "hint.empty":  "输入时间戳或日期时间进行转换",
+                               "hint.invalid":  "无法解析这个值",
+                               "hint.invalid.subtitle":  "请输入 Unix 时间戳或日期，例如 2009-05-01 14:57:32",
+                               "action.copy":  "复制",
+                               "lang.code":  "zh",
+                               "setting.utc_offset":  "本地 UTC 偏移",
+                               "setting.utc_offset.tooltip":  "Wasm 插件无法读取系统时区，请填写偏移，如 +08:00 或 -5（留空则读取 TZ 环境变量，否则使用 UTC）"
+                           }
+             }
+}
