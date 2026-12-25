@@ -5,7 +5,7 @@
     "Version":  "2.0.1",
     "MinWoxVersion":  "2.5.2",
     "Description":  "i18n:plugin.description",
-    "Icon":  "emoji:🕗",
+    "Icon":  "relative:images/app.svg",
     "TriggerKeywords":  [
                             "tt"
                         ],

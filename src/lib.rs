@@ -468,7 +468,7 @@ fn handle_text(text: &str, now_ms: i64, offset: i64, zh: bool, hint: &str) -> Ou
 }
 
 fn plugin_icon() -> WoxImage {
-    WoxImage::emoji("🕗")
+    WoxImage::relative_path("images/app.svg")
 }
 
 fn now_millis() -> i64 {
